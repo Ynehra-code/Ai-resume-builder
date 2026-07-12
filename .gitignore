@@ -1,5 +1,5 @@
 node_modules/
-build/
 .env
+dist/
+build/
 .DS_Store
-*.local
